@@ -1,0 +1,6 @@
+{
+  "name": "EasyTalk – Your Voice, Your Way",
+  "description": "Multilingual AI-powered assistive communication PWA with EasyTalk Connect smart-device integration for BLE switches, ESP32 Wi-Fi IoT controllers, smart scanning, smart-home control, and emergency hardware.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
